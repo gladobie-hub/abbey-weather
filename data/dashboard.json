@@ -3,21 +3,14 @@
   "updated": "2026-11-29",
   "source": "SEPA on-farm gauge (station 36870) &middot; Open-Meteo",
   "weekly": {
-    "weekEnding": "2026-11-27",
-    "totalRain": 16,
-    "avgMin": -1.1,
-    "avgMax": 4.5,
+    "weekEnding": "2026-11-28",
+    "totalRain": 23.6,
+    "avgMin": -0.4,
+    "avgMax": 4.4,
     "maxWind": 18,
     "days": 7
   },
   "days": [
-    {
-      "date": "2026-11-14",
-      "rain": 2,
-      "tmin": -0.2,
-      "tmax": 7.8,
-      "wind": 15
-    },
     {
       "date": "2026-11-15",
       "rain": 8.4,
@@ -108,26 +101,26 @@
       "tmin": -1.1,
       "tmax": 2.9,
       "wind": 18
+    },
+    {
+      "date": "2026-11-28",
+      "rain": 7.6,
+      "tmin": 0.5,
+      "tmax": 4,
+      "wind": 16
     }
   ],
   "lastYear": {
     "label": "2025",
     "weekly": {
-      "weekEnding": "2025-11-27",
-      "totalRain": 43.4,
-      "avgMin": 0.8,
-      "avgMax": 6.4,
+      "weekEnding": "2025-11-28",
+      "totalRain": 46.8,
+      "avgMin": 2.3,
+      "avgMax": 7,
       "maxWind": 26,
       "days": 7
     },
     "days": [
-      {
-        "date": "2025-11-14",
-        "rain": 1.8,
-        "tmin": 4.9,
-        "tmax": 6.7,
-        "wind": 20
-      },
       {
         "date": "2025-11-15",
         "rain": 0,
@@ -218,6 +211,13 @@
         "tmin": 7.1,
         "tmax": 11.8,
         "wind": 26
+      },
+      {
+        "date": "2025-11-28",
+        "rain": 6.4,
+        "tmin": 5.6,
+        "tmax": 7.2,
+        "wind": 25
       }
     ]
   }
