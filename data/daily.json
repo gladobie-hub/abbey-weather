@@ -3,19 +3,19 @@
     "id": 36870,
     "name": "Abbey St Bathans"
   },
-  "fetchedAt": "2026-11-28T17:47:41.335Z",
+  "fetchedAt": "2026-11-29T18:16:17.402Z",
   "dayDefinition": "09:00 UTC to 09:00 UTC, stamped with the START date",
   "units": "mm",
   "encoding": "mm[i] is the total for the day (firstDate + i days). Dates are consecutive with none missing. null means no reading was received — never read it as zero rainfall",
   "firstDate": "2005-01-01",
-  "lastDate": "2026-11-27",
-  "count": 8001,
+  "lastDate": "2026-11-28",
+  "count": 8002,
   "gaps": 50,
   "qualityCounts": {
     "good": 1531,
     "unknown": 2073,
     "missing": 50,
-    "unclassified": 4037,
+    "unclassified": 4038,
     "suspect": 310
   },
   "stats": {
@@ -93,7 +93,7 @@
       "2023": 1062.8,
       "2024": 910.6,
       "2025": 772.8,
-      "2026": 681
+      "2026": 688.6
     },
     "hydrologicalYearTotals": {
       "2004": 672.8,
@@ -118,7 +118,7 @@
       "2023": 1175.8,
       "2024": 671.4,
       "2025": 829.4,
-      "2026": 180.4
+      "2026": 188
     },
     "note": "hydrological year runs October–September, named for the year it starts. Years at either end of the record are partial. Dry run counts days of exactly 0.0mm; a missing reading breaks the run"
   },
@@ -8487,6 +8487,7 @@
     8.8,
     0.2,
     4.8,
-    1.4
+    1.4,
+    7.6
   ]
 }
