@@ -6,9 +6,9 @@
     "lat": 55.853,
     "lon": -2.387
   },
-  "fetchedAt": "2026-11-29T00:36:45.674Z",
-  "lastReadingAt": "2026-11-29T00:30:00.000Z",
-  "stalenessMinutes": 7,
+  "fetchedAt": "2026-11-29T08:44:22.692Z",
+  "lastReadingAt": "2026-11-29T08:30:00.000Z",
+  "stalenessMinutes": 14,
   "rainfall": {
     "units": "mm",
     "sinceMidnightLocal": {
@@ -25,7 +25,7 @@
       "mm": 7.6
     },
     "last36h": {
-      "mm": 8,
+      "mm": 7.6,
       "source": "SEPA Hour.36HourTotal"
     },
     "last7d": {
@@ -52,9 +52,9 @@
   },
   "riverLevel": {
     "units": "m",
-    "m": 0.502,
-    "at": "2026-11-29T00:30:00.000Z",
-    "trend": "rising",
+    "m": 0.451,
+    "at": "2026-11-29T08:30:00.000Z",
+    "trend": "falling",
     "lastClosedDay": {
       "date": "2026-11-27",
       "min": 0.341,
