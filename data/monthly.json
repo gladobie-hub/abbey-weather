@@ -3,7 +3,7 @@
     "id": 36870,
     "name": "Abbey St Bathans"
   },
-  "fetchedAt": "2026-12-04T18:20:49.947Z",
+  "fetchedAt": "2026-12-05T18:23:48.282Z",
   "units": "mm",
   "note": "computed from the daily record; SEPA's Month.Total and LongTermValue Min/Max series are empty at this station. 'complete' months only are used for the long-term figures",
   "months": [
@@ -1850,8 +1850,8 @@
     },
     {
       "month": "2026-12",
-      "mm": 1,
-      "daysWithData": 3,
+      "mm": 1.4,
+      "daysWithData": 4,
       "gaps": 0,
       "complete": false
     }
