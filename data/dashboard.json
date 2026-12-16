@@ -1,23 +1,16 @@
 {
   "location": "Abbey St Bathans, Berwickshire",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "source": "SEPA on-farm gauge (station 36870) &middot; Open-Meteo",
   "weekly": {
-    "weekEnding": "2026-12-13",
-    "totalRain": 11.4,
-    "avgMin": 3,
-    "avgMax": 8.8,
+    "weekEnding": "2026-12-14",
+    "totalRain": 12.8,
+    "avgMin": 3.1,
+    "avgMax": 9,
     "maxWind": 24,
     "days": 7
   },
   "days": [
-    {
-      "date": "2026-11-30",
-      "rain": 0.6,
-      "tmin": 7.2,
-      "tmax": 11.8,
-      "wind": 22
-    },
     {
       "date": "2026-12-01",
       "rain": 1,
@@ -108,26 +101,26 @@
       "tmin": 6.7,
       "tmax": 8.2,
       "wind": 24
+    },
+    {
+      "date": "2026-12-14",
+      "rain": 1.8,
+      "tmin": 8.2,
+      "tmax": 11.4,
+      "wind": 15
     }
   ],
   "lastYear": {
     "label": "2025",
     "weekly": {
-      "weekEnding": "2025-12-13",
-      "totalRain": 47.4,
-      "avgMin": 5.2,
-      "avgMax": 9.4,
+      "weekEnding": "2025-12-14",
+      "totalRain": 15.4,
+      "avgMin": 6,
+      "avgMax": 9.9,
       "maxWind": 34,
       "days": 7
     },
     "days": [
-      {
-        "date": "2025-11-30",
-        "rain": 1.8,
-        "tmin": -0.4,
-        "tmax": 3.6,
-        "wind": 21
-      },
       {
         "date": "2025-12-01",
         "rain": 13,
@@ -218,6 +211,13 @@
         "tmin": 4.1,
         "tmax": 9.5,
         "wind": 27
+      },
+      {
+        "date": "2025-12-14",
+        "rain": 0.8,
+        "tmin": 9,
+        "tmax": 10.3,
+        "wind": 28
       }
     ]
   }
