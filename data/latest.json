@@ -6,9 +6,9 @@
     "lat": 55.853,
     "lon": -2.387
   },
-  "fetchedAt": "2026-12-18T15:56:23.965Z",
-  "lastReadingAt": "2026-12-18T15:45:00.000Z",
-  "stalenessMinutes": 11,
+  "fetchedAt": "2026-12-18T18:52:31.138Z",
+  "lastReadingAt": "2026-12-18T18:45:00.000Z",
+  "stalenessMinutes": 8,
   "rainfall": {
     "units": "mm",
     "sinceMidnightLocal": {
@@ -53,7 +53,7 @@
   "riverLevel": {
     "units": "m",
     "m": 0.34,
-    "at": "2026-12-18T15:45:00.000Z",
+    "at": "2026-12-18T18:45:00.000Z",
     "trend": "steady",
     "lastClosedDay": {
       "date": "2026-12-17",
