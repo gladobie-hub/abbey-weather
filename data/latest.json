@@ -6,37 +6,37 @@
     "lat": 55.853,
     "lon": -2.387
   },
-  "fetchedAt": "2026-12-21T07:17:33.238Z",
-  "lastReadingAt": "2026-12-21T07:00:00.000Z",
-  "stalenessMinutes": 18,
+  "fetchedAt": "2026-12-21T17:53:54.034Z",
+  "lastReadingAt": "2026-12-21T17:45:00.000Z",
+  "stalenessMinutes": 9,
   "rainfall": {
     "units": "mm",
     "sinceMidnightLocal": {
-      "mm": 0,
+      "mm": 9.8,
       "dayDefinition": "midnight Europe/London (BST in summer)",
       "from": "2026-12-21T00:00:00.000Z"
     },
     "sinceHydroDay0900": {
-      "mm": 4,
+      "mm": 9.8,
       "dayDefinition": "09:00 UTC hydrological day — 10:00 local under BST",
-      "from": "2026-12-20T09:00:00.000Z"
+      "from": "2026-12-21T09:00:00.000Z"
     },
     "last24h": {
-      "mm": 10
+      "mm": 9.8
     },
     "last36h": {
-      "mm": 10.8,
+      "mm": 19.6,
       "source": "SEPA Hour.36HourTotal"
     },
     "last7d": {
-      "mm": 17
+      "mm": 26.8
     },
     "monthToDate": {
-      "mm": 31.2,
+      "mm": 41,
       "throughDayOfMonth": 21,
       "normalToDate": {
         "mm": 56.5,
-        "percentOfNormal": 55,
+        "percentOfNormal": 73,
         "rangeMm": [
           7.8,
           136
@@ -52,14 +52,14 @@
   },
   "riverLevel": {
     "units": "m",
-    "m": 0.431,
-    "at": "2026-12-21T07:00:00.000Z",
-    "trend": "falling",
+    "m": 0.446,
+    "at": "2026-12-21T17:45:00.000Z",
+    "trend": "rising",
     "lastClosedDay": {
-      "date": "2026-12-19",
-      "min": 0.34,
-      "mean": 0.345,
-      "max": 0.349
+      "date": "2026-12-20",
+      "min": 0.349,
+      "mean": 0.485,
+      "max": 0.658
     }
   },
   "quality": {
